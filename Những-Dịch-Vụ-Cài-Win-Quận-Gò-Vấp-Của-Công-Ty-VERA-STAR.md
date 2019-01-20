@@ -15,9 +15,10 @@ Vệ sinh Macbook giá : 200k – 250k.
 Vệ sinh máy bàn, PC giá : 80-150k ( tùy số lượng, gói dịch vụ ).
 
 ### Cài Win Tận Nơi quận Gò Vấp Giá Rẻ
-     [Cai win quan go vap](https://www.google.com/url?sa=t&rct=j&q=&esrc=s&source=web&cd=6&ved=0ahUKEwiupOT36pncAhUBeysKHSD1AH4QFghLMAU&url=http%3A%2F%2Fsuamaytinhbinhdan.com%2Fcai-win-tan-noi-quan-go-vap%2F&usg=AOvVaw33x0U3nhtj8NTu7uT4PJXt)  Chuyên Nghiệp  – Nhanh Chóng – Hiệu Quả về xử lý sửa chữa các bệnh như: nóng tắt, treo, đơ, màn hình xanh, chơp chớp, giật giật, mất tiếng, mất âm thanh, loa hư, phím hư, sạc hư, màn hình hư, nút nguồn sạc adapter, chuột, ổ cứng, ram, cpu, cáp màn hình, vỏ laptop, bàn lề, ốc vít, khay ổ dvd, cd… 
 
-      Với chi phí sửa chữa trọn gói cho một máy chỉ từ 100.000 — 150.000 Đ/máy. ( bao gồm cài đặt windown xp / 7/ vista / 8 , cài đặt các phần mền cần thiết thông dụng, diệt virus  bằng phần mền bản quyền kaspersky, vệ sinh máy tính để bàn, bảo trì máy tính của bạn. 
+       Chuyên Nghiệp  – Nhanh Chóng – Hiệu Quả về xử lý sửa chữa các bệnh như: nóng tắt, treo, đơ, màn hình xanh, chơp chớp, giật giật, mất tiếng, mất âm thanh, loa hư, phím hư, sạc hư, màn hình hư, nút nguồn sạc adapter, chuột, ổ cứng, ram, cpu, cáp màn hình, vỏ laptop, bàn lề, ốc vít, khay ổ dvd, cd… 
+
+      [Cai win quan go vap](https://www.google.com/url?sa=t&rct=j&q=&esrc=s&source=web&cd=6&ved=0ahUKEwiupOT36pncAhUBeysKHSD1AH4QFghLMAU&url=http%3A%2F%2Fsuamaytinhbinhdan.com%2Fcai-win-tan-noi-quan-go-vap%2F&usg=AOvVaw33x0U3nhtj8NTu7uT4PJXt) Với chi phí sửa chữa trọn gói cho một máy chỉ từ 100.000 — 150.000 Đ/máy. ( bao gồm cài đặt windown xp / 7/ vista / 8 , cài đặt các phần mền cần thiết thông dụng, diệt virus  bằng phần mền bản quyền kaspersky, vệ sinh máy tính để bàn, bảo trì máy tính của bạn. 
 
 
 ![Sua may tinh quan go vap](https://suamaytinhbinhdan.com/wp-content/uploads/2018/11/dich-vu-cai-win.png)
