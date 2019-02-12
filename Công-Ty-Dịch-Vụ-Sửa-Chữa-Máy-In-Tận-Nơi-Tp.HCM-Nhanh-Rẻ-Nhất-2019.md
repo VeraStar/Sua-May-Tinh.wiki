@@ -1,7 +1,7 @@
 # CÔNG TY SỬA CHỮA MÁY IN TẬN NƠI TPHCM CHUYÊN NGHIỆP
 ![so dien thoai sua may in tphcm](https://verastar.info/wp-content/uploads/2018/05/hotline-2.png)
 
-[Công Ty Dịch vụ Tin Học VERA STAR](https://verastar.info/) chúng tôi chuyên nhận sửa máy in tận nơi giá cả phải chăng mà chất lượng tuyệt vời. Sửa Máy in tân nơi tphcm ( tại nhà, tận nhà ) các dòng máy in như:  Hp, Sam sung, Xerox, Borther, Panasonic , Toshiba tận nhà giá rẻ…. Đến với Sửa Máy Tính Tận Nơi TpHCM Chuyên Nghiệp của Vera Star, dịch vụ chúng tôi tự tin đáp ứng mọi yêu cầu của khách hàng, ngay cả những khách hàng khó tính nhất. 
+[Công Ty Dịch vụ Tin Học VERA STAR](https://verastar.info/) chúng tôi chuyên nhận sửa máy in tận nơi giá cả phải chăng mà chất lượng tuyệt vời. [Sửa máy in tại nhà tphcm](https://github.com/VeraStar/Sua-May-Tinh/wiki/C%C3%B4ng-Ty-D%E1%BB%8Bch-V%E1%BB%A5-S%E1%BB%ADa-Ch%E1%BB%AFa-M%C3%A1y-In-T%E1%BA%ADn-N%C6%A1i-Tp.HCM-Nhanh-R%E1%BA%BB-Nh%E1%BA%A5t-2019) ( tại nhà, tận nhà ) các dòng máy in như:  Hp, Sam sung, Xerox, Borther, Panasonic , Toshiba tận nhà giá rẻ…. Đến với Sửa Máy Tính Tận Nơi TpHCM Chuyên Nghiệp của Vera Star, dịch vụ chúng tôi tự tin đáp ứng mọi yêu cầu của khách hàng, ngay cả những khách hàng khó tính nhất. 
 Gọi Ngay **08 6561 6562**  – **0973 446 142** –  **0908 908 442**  Để được tư vấn và hỗ trợ !( Có xuất VAT, Có mặt trong 20-40p ).
 
 ![Sua may in tphcm](https://verastar.info/wp-content/uploads/2018/11/sua-may-in-vera-star.png)
