@@ -1,6 +1,8 @@
 # CÔNG TY SỬA CHỮA MÁY IN TẬN NƠI TPHCM CHUYÊN NGHIỆP
+![so dien thoai sua may in tphcm](https://verastar.info/wp-content/uploads/2018/05/hotline-2.png)
 
-[Công Ty Dịch vụ Tin Học VERA STAR](https://verastar.info/) chúng tôi chuyên nhận sửa máy in tận nơi giá cả phải chăng mà chất lượng tuyệt vời. Sửa Máy in tân nơi tphcm ( tại nhà, tận nhà ) các dòng máy in như:  Hp, Sam sung, Xerox, Borther, Panasonic , Toshiba tận nhà giá rẻ…. Đến với Sửa Máy Tính Tận Nơi TpHCM Chuyên Nghiệp của Vera Star, dịch vụ chúng tôi tự tin đáp ứng mọi yêu cầu của khách hàng, ngay cả những khách hàng khó tính nhất. Gọi Ngay 08 6561 6562  – 0973 446 142 –  0908 908 442  Để được tư vấn và hỗ trợ !( Có xuất VAT, Có mặt trong 20-40p ).
+[Công Ty Dịch vụ Tin Học VERA STAR](https://verastar.info/) chúng tôi chuyên nhận sửa máy in tận nơi giá cả phải chăng mà chất lượng tuyệt vời. Sửa Máy in tân nơi tphcm ( tại nhà, tận nhà ) các dòng máy in như:  Hp, Sam sung, Xerox, Borther, Panasonic , Toshiba tận nhà giá rẻ…. Đến với Sửa Máy Tính Tận Nơi TpHCM Chuyên Nghiệp của Vera Star, dịch vụ chúng tôi tự tin đáp ứng mọi yêu cầu của khách hàng, ngay cả những khách hàng khó tính nhất. 
+Gọi Ngay **08 6561 6562**  – **0973 446 142** –  **0908 908 442**  Để được tư vấn và hỗ trợ !( Có xuất VAT, Có mặt trong 20-40p ).
 
 ![Sua may in tphcm](https://verastar.info/wp-content/uploads/2018/11/sua-may-in-vera-star.png)
 
@@ -21,4 +23,4 @@ Bơm Mực máy in HP: HP 1102, HP 2035, HP 1115, HP 1160, HP 1020, HP 1320, HP 
 Đổ Mực máy in Epson:  Epson IQ310, Epson IQ300, Epson T60, Epson I310, Epson I805, Epson 1390,  Epson 1430, Epson I1800, Epson I360, ..Mực in Panasonic: Panasonic 1520, Panasonic 1500, Panasonic 772, Panasonic 2085, Panasonic 2120, Panasonic 3030, Panasonic 2025, Panasonic 2130…
 Sạc Mực in Brother: Brother 2 mặt, Brother MFC-I2701DW, Brother 2321D, Brother 1201, Brother 2361, Brother 2240D, Brother 2130, … 
 
-![so dien thoai sua may in tphcm](https://verastar.info/wp-content/uploads/2018/05/hotline-2.png)
+
